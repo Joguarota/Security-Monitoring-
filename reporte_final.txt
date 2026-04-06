@@ -1,0 +1,4 @@
+--- REPORTE DE INCIDENTES SSH ---
+Total de intentos fallidos: 15
+Total de accesos exitosos: 1
+Direcciones IP con actividad sospechosa: 192.168.1.50
